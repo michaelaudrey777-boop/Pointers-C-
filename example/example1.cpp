@@ -17,5 +17,8 @@ int main() {
     1. When used in declaration (string* ptr), it creates a pointer variable.
     2. When not used in declaration, it act as a dereference operator.*/
 
-    
+    // Change the value of the pointer
+    *ptr = "Hamburger"; 
+    cout << *ptr << "\n"; // Output the new value of the pointer (Hamburger)
+    cout << food << "\n"; // Output the new value of the food variable (Hamburger)
 }
